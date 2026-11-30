@@ -1,2 +1,2 @@
 # MiniCompilador
-Proyecto final Análisis Numérico
+Proyecto final Teoría de la Computación
