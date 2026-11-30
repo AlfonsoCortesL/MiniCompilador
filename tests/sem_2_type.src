@@ -1,0 +1,5 @@
+int x;
+bool b;
+x = true;
+if (x) { print(1); }
+b = 1 + 2;

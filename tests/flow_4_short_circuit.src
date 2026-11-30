@@ -1,0 +1,5 @@
+// the right side must NOT run when the left side decides the result
+int x;
+x = 0;
+if (x != 0 && 10 / x > 1) { print(1); } else { print(0); }
+if (x == 0 || 10 / x > 1) { print(1); } else { print(0); }

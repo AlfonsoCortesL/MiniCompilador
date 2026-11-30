@@ -1,0 +1,7 @@
+int i, sum, n;
+i = 1;
+sum = 0;
+while (i <= 10) { sum = sum + i; i = i + 1; }
+print(sum);
+n = 3;
+while (n > 0) { print(n); n = n - 1; }

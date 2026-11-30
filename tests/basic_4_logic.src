@@ -1,0 +1,8 @@
+int x;
+bool p, q;
+x = 4;
+p = x > 3;
+q = !p || x == 4;
+print(p);
+print(q);
+print(x != 4 && p);

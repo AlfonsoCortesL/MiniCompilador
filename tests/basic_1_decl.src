@@ -1,0 +1,5 @@
+// declarations get default values: 0 and false
+int a, b;
+bool ok;
+print(a);
+print(ok);

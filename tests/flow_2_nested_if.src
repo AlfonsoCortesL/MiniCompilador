@@ -1,0 +1,6 @@
+int n;
+n = 15;
+if (n > 10) {
+    if (n > 20) { print(2); } else { print(1); }
+}
+print(n);

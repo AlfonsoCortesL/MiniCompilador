@@ -1,0 +1,25 @@
+// gcd(48, 18) by repeated subtraction
+int a, b;
+a = 48; b = 18;
+while (a != b) {
+    if (a > b) { a = a - b; } else { b = b - a; }
+}
+print(a);
+
+// first 10 Fibonacci numbers
+int f1, f2, tmp, k;
+f1 = 0; f2 = 1; k = 0;
+while (k < 10) {
+    print(f1);
+    tmp = f1 + f2; f1 = f2; f2 = tmp;
+    k = k + 1;
+}
+
+// Collatz: steps to reach 1 starting from 27
+int c, steps;
+c = 27; steps = 0;
+while (c != 1) {
+    if (c / 2 * 2 == c) { c = c / 2; } else { c = 3 * c + 1; }
+    steps = steps + 1;
+}
+print(steps);

@@ -1,0 +1,14 @@
+// primes up to 30 (trial division, nested loops)
+int n, d;
+bool isPrime;
+n = 2;
+while (n <= 30) {
+    isPrime = true;
+    d = 2;
+    while (d * d <= n) {
+        if (n / d * d == n) { isPrime = false; }
+        d = d + 1;
+    }
+    if (isPrime) { print(n); }
+    n = n + 1;
+}
